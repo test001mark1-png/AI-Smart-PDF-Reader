@@ -15,4 +15,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "AISmartPDFReader"
-include(":app")￼Enter
+include(":app")
