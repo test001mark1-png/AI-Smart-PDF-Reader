@@ -1,4 +1,4 @@
-herepackage com.smartpdf.reader
+package com.smartpdf.reader
 
 import android.app.Activity
 import android.os.Bundle
